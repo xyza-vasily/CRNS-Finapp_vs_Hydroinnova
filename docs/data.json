@@ -1,7 +1,47 @@
 {
-  "updated_at": "2026-11-28T16:36:38.797804+00:00",
+  "updated_at": "2026-11-29T16:41:59.415318+00:00",
   "start_date": "2026-08-20T00:00:00+00:00",
   "hydroinnova": [
+    {
+      "timestamp": "2026-11-29T16:12:00+00:00",
+      "N1_cph": 1305.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-11-29T15:12:00+00:00",
+      "N1_cph": 1300.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-11-29T14:12:00+00:00",
+      "N1_cph": 1310.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-11-29T13:12:00+00:00",
+      "N1_cph": 1260.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-11-29T12:12:00+00:00",
+      "N1_cph": 1343.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-11-29T11:12:00+00:00",
+      "N1_cph": 1299.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-11-29T10:16:00+00:00",
+      "N1_cph": 1245.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-11-29T09:14:00+00:00",
+      "N1_cph": 7.0,
+      "source": "hydroinnova"
+    },
     {
       "timestamp": "2026-11-28T04:10:00+00:00",
       "N1_cph": 1257.0,
