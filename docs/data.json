@@ -1,7 +1,87 @@
 {
-  "updated_at": "2026-12-09T23:02:25.959677+00:00",
+  "updated_at": "2026-12-11T01:02:46.036172+00:00",
   "start_date": "2026-08-20T00:00:00+00:00",
   "hydroinnova": [
+    {
+      "timestamp": "2026-12-11T00:32:00+00:00",
+      "N1_cph": 1738.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T23:32:00+00:00",
+      "N1_cph": 1789.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T22:36:00+00:00",
+      "N1_cph": 1713.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T21:36:00+00:00",
+      "N1_cph": 1699.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T20:32:00+00:00",
+      "N1_cph": 1723.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T19:40:00+00:00",
+      "N1_cph": 1771.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T18:32:00+00:00",
+      "N1_cph": 1644.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T17:40:00+00:00",
+      "N1_cph": 1676.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T16:32:00+00:00",
+      "N1_cph": 1748.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T15:40:00+00:00",
+      "N1_cph": 1636.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T14:32:00+00:00",
+      "N1_cph": 1610.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T13:36:00+00:00",
+      "N1_cph": 1614.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T12:32:00+00:00",
+      "N1_cph": 1618.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T11:32:00+00:00",
+      "N1_cph": 1635.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T10:40:00+00:00",
+      "N1_cph": 1568.0,
+      "source": "hydroinnova"
+    },
+    {
+      "timestamp": "2026-12-10T09:35:00+00:00",
+      "N1_cph": 7.0,
+      "source": "hydroinnova"
+    },
     {
       "timestamp": "2026-12-09T03:40:00+00:00",
       "N1_cph": 1459.0,
